@@ -33,7 +33,7 @@
         <h2>Profile</h2>
         <div class="profile-container">
             <div class="profile-photo">
-                <img src="Asset/WhatsApp Image 2026-12-30 at 11.14.25.jpeg" alt="Foto Profile">
+                <img src="Asset/Image/WhatsApp Image 2026-12-30 at 11.14.25.jpeg" alt="Foto Profile">
             </div>
             <div class="profile-text">
                 <p>Bordir Kreatif merupakan tempat layanan bordir logo, nama seragam, dan patch yang hadir
@@ -52,7 +52,7 @@
             <li>
                 <figure class="foto-card">
                     <span class="caption1">Foto 1</span>
-                    <img src="Asset/WhatsApp Image 2026-12-30 at 11.14.26.jpeg" alt="Layanan Bordir Kreatif" />
+                    <img src="Asset/Image/WhatsApp Image 2026-12-30 at 11.14.26.jpeg" alt="Layanan Bordir Kreatif" />
                     <figcaption>
                         <h3>Layanan Bordir Kreatif</h3>
                         <p>Logo Dada, Nama Seragam, dan Badge Lengan</p>
@@ -62,7 +62,7 @@
             <li>
                 <figure class="foto-card">
                     <span class="caption1">Foto 2</span>
-                    <img src="Asset/WhatsApp Image 2026-12-30 at 11.14.26 (2).jpeg" alt="Proses Bordir" />
+                    <img src="Asset/Image/WhatsApp Image 2026-12-30 at 11.14.26 (2).jpeg" alt="Proses Bordir" />
                     <figcaption>
                         <h3>Proses Terjadwal</h3>
                         <p>Cek Desain, Dibordir, Siap Diambil</p>
@@ -72,7 +72,7 @@
             <li>
                 <figure class="foto-card">
                     <span class="caption1">Foto 3</span>
-                    <img src="Asset/WhatsApp Image 2026-12-30 at 11.14.26 (1).jpeg" alt="Pengemasan Bordir" />
+                    <img src="Asset/Image/WhatsApp Image 2026-12-30 at 11.14.26 (1).jpeg" alt="Pengemasan Bordir" />
                     <figcaption>
                         <h3>Pembayaran Mudah</h3>
                         <p>Tunai, Transfer, dan QRIS</p>
